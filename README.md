@@ -1,16 +1,18 @@
-## Hi there 👋
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/header-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/header-light.svg"><img src="cards/header-dark.svg" width="100%" alt="Ystreem — animated pixel portrait and name"></picture></p>
 
-<!--
-**NjnYstreem/NjnYstreem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/about-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/about-light.svg"><img src="cards/about-dark.svg" width="100%" alt="About — commit log"></picture></p>
 
-Here are some ideas to get you started:
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/stack-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/stack-light.svg"><img src="cards/stack-dark.svg" width="100%" alt="Tools and technologies"></picture></p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/stats-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/stats-light.svg"><img src="cards/stats-dark.svg" width="49%" alt="Verified public repository statistics"></picture> <picture><source media="(prefers-color-scheme: dark)" srcset="cards/languages-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/languages-light.svg"><img src="cards/languages-dark.svg" width="49%" alt="Repository languages"></picture></p>
+
+<p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/streak-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/streak-light.svg"><img src="cards/streak-dark.svg" width="100%" alt="Yearly contribution calendar"></picture></p>
+
+<p align="center"><a href="https://github.com/NjnYstreem/GradeLink"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/project-0-light.svg"><img src="cards/project-0-dark.svg" width="49%" alt="GradeLink project"></picture></a> <a href="https://github.com/NjnYstreem/Dekvoro"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/project-1-light.svg"><img src="cards/project-1-dark.svg" width="49%" alt="Dekvoro project"></picture></a></p>
+
+<p align="center"><a href="https://github.com/NjnYstreem/fernbox"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/project-2-light.svg"><img src="cards/project-2-dark.svg" width="49%" alt="fernbox project"></picture></a> <a href="https://github.com/NjnYstreem/QuickTodo"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/project-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/project-3-light.svg"><img src="cards/project-3-dark.svg" width="49%" alt="QuickTodo project"></picture></a></p>
+
+<p align="center"><a href="https://github.com/NjnYstreem"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-0-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-0-light.svg"><img src="cards/link-0-dark.svg" width="23%" alt="GitHub"></picture></a> <a href="https://ystreem.online"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-1-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-1-light.svg"><img src="cards/link-1-dark.svg" width="23%" alt="Portfolio"></picture></a> <a href="https://www.instagram.com/ydzn.blend/"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-2-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-2-light.svg"><img src="cards/link-2-dark.svg" width="23%" alt="Instagram"></picture></a> <a href="https://github.com/NjnYstreem?tab=repositories"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/link-3-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/link-3-light.svg"><img src="cards/link-3-dark.svg" width="23%" alt="Repositories"></picture></a></p>
+
+<p align="center"><a href="https://ystreem.online"><picture><source media="(prefers-color-scheme: dark)" srcset="cards/footer-dark.svg"><source media="(prefers-color-scheme: light)" srcset="cards/footer-light.svg"><img src="cards/footer-dark.svg" width="100%" alt="Ystreem — portfolio"></picture></a></p>
+

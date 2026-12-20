@@ -1,0 +1,12 @@
+YSTREEM PIXEL PROFILE — README SETUP
+
+1. Extract this ZIP, open the folder and open preview.html in a browser to see the animated SVG cards. Switch between dark and light mode with the button.
+2. When happy with the design, upload the folder contents (except preview.html and INSTALL.txt if you prefer) to your PUBLIC NjnYstreem/NjnYstreem profile repository. Preserve all folders and the root README.md.
+3. To keep the stats and contributions updated, enable the Refresh profile cards GitHub Actions workflow and run it once. It uses the repository's automatically supplied GITHUB_TOKEN; no personal token is stored. Its contents:write permission allows committing only the generated profile files. Scheduled updates refresh each day.
+4. Edit profile/config.json to change your name, bio, projects, palette, tools or links. Run npm run render to regenerate the SVGs; npm run preview regenerates the preview. Node 20+ is required. npm ci has no third-party dependencies.
+
+Initial data is a verified snapshot of six accessible public repositories, not fabricated contribution history. Until the GitHub API refresh runs, the contribution calendar is deliberately empty and labeled pending. The initial language chart counts primary languages of repositories, not total bytes; the refresh changes it to aggregated language bytes.
+
+The design uses an embedded subset of DM Mono, an open-source font; the included license is in profile/FONT-LICENSE.txt. The source portrait was supplied by the user, and the README uses a 40×40 sampled tile grid. All graphics are self-contained SVGs. No external assets or services are required to render animation. Each animation respects the reduced-motion setting.
+
+Note: Instagram is based on the user's previously supplied handle; no LinkedIn or email address was guessed. Those can be added in config.json.

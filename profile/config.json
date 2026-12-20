@@ -1,0 +1,102 @@
+{
+  "username": "NjnYstreem",
+  "name": "Ystreem",
+  "role": "BCA student / Full-stack developer in training / 3D designer",
+  "location": "India",
+  "about": [
+    [
+      "today",
+      "build: GradeLink and Dekvoro"
+    ],
+    [
+      "this week",
+      "learn: Node.js, React and SQL"
+    ],
+    [
+      "Dec 2026",
+      "ship: fernbox personal cloud"
+    ],
+    [
+      "ongoing",
+      "create: software and 3D designs"
+    ]
+  ],
+  "stack": [
+    "HTML",
+    "CSS",
+    "Python",
+    "JavaScript",
+    "Node.js",
+    "React",
+    "SQL",
+    "Blender"
+  ],
+  "projects": [
+    {
+      "name": "GradeLink",
+      "desc": "Mobile control surface for DaVinci Resolve",
+      "url": "https://github.com/NjnYstreem/GradeLink"
+    },
+    {
+      "name": "Dekvoro",
+      "desc": "USB-connected Android PC control deck",
+      "url": "https://github.com/NjnYstreem/Dekvoro"
+    },
+    {
+      "name": "fernbox",
+      "desc": "Self-hosted personal cloud storage",
+      "url": "https://github.com/NjnYstreem/fernbox"
+    },
+    {
+      "name": "QuickTodo",
+      "desc": "Lightweight Windows task manager",
+      "url": "https://github.com/NjnYstreem/QuickTodo"
+    }
+  ],
+  "links": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/NjnYstreem"
+    },
+    {
+      "name": "Portfolio",
+      "url": "https://ystreem.online"
+    },
+    {
+      "name": "Instagram",
+      "url": "https://www.instagram.com/ydzn.blend/"
+    },
+    {
+      "name": "Repositories",
+      "url": "https://github.com/NjnYstreem?tab=repositories"
+    }
+  ],
+  "theme": {
+    "dark": {
+      "background": "#140A0B",
+      "surface": "#2E1A1C",
+      "ink": "#FBF3EC",
+      "muted": "#A98F8B",
+      "scale": [
+        "#2E1A1C",
+        "#512026",
+        "#8F343E",
+        "#C74C56",
+        "#F17D83"
+      ]
+    },
+    "light": {
+      "background": "#FBF3EC",
+      "surface": "#EAD3CC",
+      "ink": "#1E0B0C",
+      "muted": "#7A5E5A",
+      "scale": [
+        "#EAD3CC",
+        "#E9B6B4",
+        "#D77A7D",
+        "#B8424E",
+        "#852630"
+      ]
+    }
+  }
+}

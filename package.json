@@ -1,0 +1,1 @@
+{"name":"ystreem-profile-cards","version":"1.0.0","private":true,"type":"module","scripts":{"render":"node profile/render.mjs","fetch":"node profile/fetch.mjs","update":"npm run fetch && npm run render","preview":"node profile/preview.mjs"},"engines":{"node":">=20"}}

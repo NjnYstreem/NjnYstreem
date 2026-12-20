@@ -1,0 +1,92 @@
+[
+  {
+    "name": "header",
+    "w": 1280,
+    "h": 420,
+    "label": "Ystreem — animated pixel portrait and name"
+  },
+  {
+    "name": "about",
+    "w": 1280,
+    "h": 310,
+    "label": "About — commit log"
+  },
+  {
+    "name": "stack",
+    "w": 1280,
+    "h": 235,
+    "label": "Tools and technologies"
+  },
+  {
+    "name": "stats",
+    "w": 630,
+    "h": 345,
+    "label": "Verified public repository statistics"
+  },
+  {
+    "name": "languages",
+    "w": 630,
+    "h": 345,
+    "label": "Repository languages"
+  },
+  {
+    "name": "streak",
+    "w": 1280,
+    "h": 270,
+    "label": "Yearly contribution calendar"
+  },
+  {
+    "name": "project-0",
+    "w": 630,
+    "h": 196,
+    "label": "GradeLink project"
+  },
+  {
+    "name": "project-1",
+    "w": 630,
+    "h": 196,
+    "label": "Dekvoro project"
+  },
+  {
+    "name": "project-2",
+    "w": 630,
+    "h": 196,
+    "label": "fernbox project"
+  },
+  {
+    "name": "project-3",
+    "w": 630,
+    "h": 196,
+    "label": "QuickTodo project"
+  },
+  {
+    "name": "link-0",
+    "w": 300,
+    "h": 100,
+    "label": "GitHub"
+  },
+  {
+    "name": "link-1",
+    "w": 300,
+    "h": 100,
+    "label": "Portfolio"
+  },
+  {
+    "name": "link-2",
+    "w": 300,
+    "h": 100,
+    "label": "Instagram"
+  },
+  {
+    "name": "link-3",
+    "w": 300,
+    "h": 100,
+    "label": "Repositories"
+  },
+  {
+    "name": "footer",
+    "w": 1280,
+    "h": 80,
+    "label": "Ystreem — portfolio"
+  }
+]

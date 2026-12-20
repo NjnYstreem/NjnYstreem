@@ -1,0 +1,79 @@
+{
+  "generated": "2026-12-20",
+  "source": "Verified public repositories (connected account)",
+  "repoCount": 6,
+  "stars": 4,
+  "forks": 0,
+  "repositories": [
+    {
+      "name": "fernbox",
+      "description": "Build your own private cloud from the ground up. A lightweight, self-hosted alternative to Google Drive with a complete step-by-step installation guide.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/NjnYstreem/fernbox",
+      "pushed": "2026-12-11T09:56:43Z"
+    },
+    {
+      "name": "GradeLink",
+      "description": " Turn your phone into a lightweight control surface for DaVinci Resolve. Color grading, editing shortcuts, live preview, and workspace synchronization over USB or Wi-Fi.",
+      "language": "Python",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/NjnYstreem/GradeLink",
+      "pushed": "2026-12-19T18:55:54Z"
+    },
+    {
+      "name": "Dekvoro",
+      "description": "Turn your Android phone into a customizable USB-connected PC control deck.",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/NjnYstreem/Dekvoro",
+      "pushed": "2026-12-19T18:46:37Z"
+    },
+    {
+      "name": "QuickTodo",
+      "description": "Lightweight to-do app for Windows. Global shortcut, categories, tags & notepad. Built with Tauri + Rust.",
+      "language": "HTML",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/NjnYstreem/QuickTodo",
+      "pushed": "2026-06-05T07:35:32Z"
+    },
+    {
+      "name": "mc-server-status",
+      "description": "A Discord bot that displays real-time Minecraft server status in an auto-updating embed — player count, version, latency and online/offline state.",
+      "language": "JavaScript",
+      "stars": 1,
+      "forks": 0,
+      "url": "https://github.com/NjnYstreem/mc-server-status",
+      "pushed": "2026-04-21T00:29:45Z"
+    },
+    {
+      "name": "NjnYstreem",
+      "description": null,
+      "language": null,
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/NjnYstreem/NjnYstreem",
+      "pushed": "2026-12-19T19:04:41Z"
+    }
+  ],
+  "languageMode": "Primary language by repository",
+  "languages": [
+    {
+      "name": "JavaScript",
+      "count": 2
+    },
+    {
+      "name": "Python",
+      "count": 2
+    },
+    {
+      "name": "HTML",
+      "count": 1
+    }
+  ],
+  "contributions": null
+}
